@@ -24,7 +24,7 @@
     "ergebnis/composer-normalize": "^2.45",
     "mll-lab/php-cs-fixer-config": "^5.10",
     "nunomaduro/larastan": "^1.0.4 || ^2.9.14 || ^3.1",
-    "orchestra/testbench": "^6.47 || ^7.52 || ^8.33 || ^9.11 || ^10 || ^11",
+    "orchestra/testbench": "^6.47 || ^7.52 || ^8.33 || ^9.11 || ^10 || ^11.4",
     "phpstan/extension-installer": "^1",
     "thecodingmachine/phpstan-safe-rule": "^1.2"
   },
